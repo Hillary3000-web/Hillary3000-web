@@ -22,7 +22,7 @@
 hillary = {
     "role"      : "Backend Engineer → Cloud & DevOps",
     "location"  : "Port Harcourt, Nigeria 🇳🇬",
-    "education" : "B.Tech Computer Science at FUTO (300L)",
+    "education" : "B.Tech Computer Science at FUTO (400L)",
     "stack"     : ["Node.js", "Django", "NestJS", "Go", "PostgreSQL", "Docker", "AWS"],
     "currently" : [
         "Preparing for AWS Solutions Architect Associate (SAA-C03)",
