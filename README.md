@@ -185,7 +185,7 @@ I'm a **backend-focused engineer** who ships complete applications end to end: A
 
 ## 🎯 What I'm Working Toward
 
-- 🏢 An **industrial training (SIWES) placement** in backend, cloud or DevOps engineering, **April – July 2027**
+- 🏢 An **industrial training (SIWES) placement** in backend, cloud or DevOps engineering, **April – october 2027**
 - ☁️ The **AWS Solutions Architect Associate** (SAA-C03) certification
 - 🌍 A **remote backend / cloud engineering role** after graduation
 - 🎓 **B.Tech Computer Science** at FUTO, graduating in 2028
